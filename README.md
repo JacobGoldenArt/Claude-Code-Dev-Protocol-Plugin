@@ -12,6 +12,11 @@ Dev Protocol enforces a disciplined development workflow:
 4. **Clean context** — Fresh subagent per feature
 5. **Verified commits** — Only commit what passes
 
+## This plugin is meant to be used **after** the App Creater plugin. Make sure you run that plugin first which will 
+get you app idea crystal clear and broken down into atomic steps then run this plugin to get a nice tight dev loop happening.
+
+https://github.com/JacobGoldenArt/Claude-Code-App-Creator
+
 ## Architecture
 
 ```
