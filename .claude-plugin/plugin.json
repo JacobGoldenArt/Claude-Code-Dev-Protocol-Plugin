@@ -1,0 +1,9 @@
+{
+  "name": "dev-protocol",
+  "version": "0.1.0",
+  "description": "Sprint-based feature development using supervisor/subagent architecture with TDD-inspired workflow",
+  "author": {
+    "name": "JG"
+  },
+  "keywords": ["development", "sprint", "tdd", "workflow", "supervisor", "subagent", "features"]
+}
